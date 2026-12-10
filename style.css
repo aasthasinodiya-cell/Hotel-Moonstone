@@ -147,7 +147,7 @@ section h2 {
 
 .room-card:hover {
     transform: translateY(-8px);
-}
+} 
 
 .room-card img {
     width: 100%;
