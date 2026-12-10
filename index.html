@@ -1,211 +1,49 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Hotel moonstone</title>
-
-    <link rel="stylesheet" href="style.css">
+    <title>The Hotel Moonston</title>
 </head>
-
 <body>
-
     <header>
-        <h1>Hotel Moonstone</h1>
-
+        <h1>Hotel Moonston</h1>
         <nav>
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#rooms">Rooms</a>
-            <a href="#Facility">Facility</a>
-            <a href="#booking">Booking</a>
-        </nav>
+            <a href="#services">Services</a>
+            <a href="contect">Contect</a>
+        </nav> 
     </header>
 
-    <!-- Home Section -->
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <h2 class="hero-title" id="special">Welcome to Hotel Moonstone</h2>
+    <!--home section-->
+<section class="about"id="about">
+    <h2>About Our Hotel</h2>
+   <p>
+    Hotel Moonstone offer a peaceful and comfortable stay with luxurious rooms, delicious food and excellent hospitality. Make your journey memorable with us.
+   </p>
+</section> 
 
-            <p>Experience Luxury, Comfort and Elegance</p>
+<!--Rooms section -->
+<section class ="room" id="room">
+    <h2>our Rooms</h2>
 
-            <a href="#rooms" class="btn">Explore Rooms</a>
+    <div class ="Room-container">
+
+        <div class="Room-card">
+            <img src="C:\Users\ASUS\OneDrive\Documents\WhatsApp Image 2026-12-05 at 8.04.11 PM.jpeg" alt="Deluxe Rooms ">
+
+        <h3>Deluxe Room</h3>
+        <p>Comfortable and elegant room with modern amenities.</p>
+        <h4>rs 2,500 /Night</h4>
+        <a href="#contact" class="btn">Book Now</a>
+
         </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="about" id="about">
-        <h2>About Our Hotel</h2>
-
-        <p>
-            Hotel Moonstones offers a peaceful and
-            comfortable stay with luxurious rooms,
-            delicious food and excellent hospitality.
-            Make your journey memorable with us.
-        </p>
-    </section>
-
-    <!-- Rooms Section -->
-    <section class="rooms" id="rooms">
-        <h2>Our Rooms</h2>
-
-        <div class="room-container">
-
-            <div class="room-card">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYCO9O6oGDRW8PYBvJKKkdA5J2HWePe1DL_ppKsiQ9ZA&s=10"
-                     alt="Deluxe Room">
-                    
-
-                <h3>Deluxe Room</h3>
-                <p>Comfortable and elegant room.</p>
-                <h4>₹2,500 / Night</h4>
-                <a href="#contact" class="btn">Book Now</a>
-            </div>
-
-            <div class="room-card">
-                <img src="https://i.pinimg.com/736x/af/96/0b/af960bcd933d8660d3b44636786b1588.jpg"
-                     alt="Luxury Room">
-
-                <h3>Luxury Room</h3>
-                <p>Enjoy a luxurious experience.</p>
-                <h4>₹4,000 / Night</h4>
-                <a href="#contact" class="btn">Book Now</a>
-            </div>
-
-            <div class="room-card">
-               <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLDHE1yxm4Y0MvqlUKiarL4nW24FZTFbFfHb3Z5FwhgA&s=10"
-                     alt="Premium Suite">
-
-                <h3>Premium Suite</h3>
-                <p>Perfect for a premium stay.</p>
-                <h4>₹6,000 / Night</h4>
-                <a href="#contact" class="btn">Book Now</a>
-            </div>
-
-
-    <!--service section-->
-   <section class="Facility" id="Facility">
-    <h2>Our Facility</h2>
-    
-   <div class="Facility-container">
-    <div class="Facility-card">
-             
-               <img src="https://t3.ftcdn.net/jpg/03/24/72/72/360_F_324727233_GwGkDp3eOeEIETimy5wbSp2983GLrkwy.jpg"
-               
-                     alt="Restaurant">
-                <h3>Restaurant</h3>
-                <p>"Taste the Luxury,Feel the Comfort"</p>
-                
-                </div>
-
-                <div class="Facility-card">
-
-                    <img src="https://media.istockphoto.com/id/2232182690/photo/luxurious-infinity-pool-with-loungers-surrounded-by-palms-and-ocean-view.jpg?s=612x612&w=0&k=20&c=6JqenrvJNFxkhAZnWznTtCJJfZ8CBvRnQaCGq7XPaKE="
-                    alt="Swimming Pool">
-                    <h3>Swimming Pool</h3>
-                    <p>dive into luxury, Feel comfortable</p>
-                   </div>
-
-                <div class="Facility-card">
-
-                   <img src="https://media.istockphoto.com/id/2212324585/photo/modern-3d-hotel-meeting-room-interior-showcasing-a-wood-conference-table.jpg?s=612x612&w=0&k=20&c=oNWZwble6APuI_6bfhKQdbpdcanpxFUEEX6wlsLKKNQ="
-                   alt="Meeting Room">
-                   <h3>Meeting area</h3> 
-                <p>Perfect for hosting events and meetings</p>
-                </section>
-                   </div>
-</div>
-       
-<section id="booking" class="section">
-    <div class="container">
-      <h2 class="section-title">Room Booking & Price Calculator</h2>
-      <p class="section-subtitle">Select dates and room type to see your estimated stay cost instantly</p>
-
-      <div class="booking-wrapper">
-        <form id="bookingForm" class="booking-form">
-          <div class="form-group">
-            <label for="guestName">Full Name</label>
-            <input type="text" id="guestName" placeholder="Enter your name" required />
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label for="roomType">Room Type</label>
-              <select id="roomType">
-                <option value="2500" data-name="Deluxe Room">Deluxe Room (₹2,500/night)</option>
-                <option value="4200" data-name="Luxury Room">Luxury Room (₹4,200/night)</option>
-                <option value="6800" data-name="Premium Suite">Premium Suite (₹6,800/night)</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="guests">Guests</label>
-              <input type="number" id="guests" min="1" max="6" value="2" required />
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label for="checkIn">Check-in Date</label>
-              <input type="date" id="checkIn" required />
-            </div>
-
-            <div class="form-group">
-              <label for="checkOut">Check-out Date</label>
-              <input type="date" id="checkOut" required />
-            </div>
-          </div>
-
-          <div class="form-group checkbox-group">
-            <input type="checkbox" id="extraBed" />
-            <label for="extraBed">Add Extra Bed (+₹600 / night)</label>
-          </div>
-
-          <p id="formError" class="error-msg"></p>
-          <button type="submit" class="btn btn-primary btn-block">Confirm Booking</button>
-        </form>
-
-        <!-- Live Summary Box -->
-        <aside class="summary-card">
-          <h3>Booking Summary</h3>
-          <div class="summary-row">
-            <span>Room:</span>
-            <strong id="summaryRoom">Standard Room</strong>
-          </div>
-          <div class="summary-row">
-            <span>Rate per night:</span>
-            <strong id="summaryRate">₹2,500</strong>
-          </div>
-          <div class="summary-row">
-            <span>Total nights:</span>
-            <strong id="summaryNights">1</strong>
-          </div>
-          <div class="summary-row">
-            <span>Extra bed:</span>
-            <strong id="summaryExtra">₹0</strong>
-          </div>
-          <hr />
-          <div class="summary-row total">
-            <span>Estimated Total:</span>
-            <strong id="summaryTotal">₹2,500</strong>
-          </div>
-          <div id="confirmationBox" class="confirmation-box hidden"></div>
-        </aside>
-      </div>
+        <div class="Room-card">
+            
+        </div>
     </div>
-  </section>
-  <br>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-    
-      <p> 2026 Hotel Moonston. Built for College Web Development Project.</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+</section>
 </body>
-</html>
+</html>   
